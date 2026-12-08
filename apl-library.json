@@ -1,0 +1,20 @@
+{
+  "name": "orcapt_sdk",
+  "package": "orcapt-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة orcapt_sdk — مكتبة orca للغة APL للغة APL",
+  "description": "مكتبة orca للغة APL. كلمات عربية للغة APL تلف حزمة orca.",
+  "entry": "orcapt_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "orcapt-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "orcapt_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-orcapt_sdk"
+}
